@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Peru Rafting for white-water rafting inquiries, trip reservations, website feedback, and company information.">
+    <meta name="author" content="Idibeke Jackson">
+
+    <link rel="stylesheet" href="styles/rafting.css">
+
+    <title>Contact Us | Peru Rafting</title>
+</head>
+
+<body>
+
+    <header>
+        <img src="images/logo.jpg" alt="Peru Rafting Logo">
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="contact-hero">
+            <h1>Contact Us</h1>
+            <p>
+                Have questions about our river trips, group bookings, or safety standards?
+                Reach out to our team in Peru—we would love to help plan your next adventure.
+            </p>
+        </section>
+
+        <section class="contact-details" aria-labelledby="company-info-heading">
+            <h2 id="company-info-heading">Company Information</h2>
+
+            <div class="contact-info-grid">
+                <div class="company-info">
+                    <p><strong>Address:</strong> Av. El Sol 415, Cusco 08002, Peru</p>
+                    <p><strong>Phone:</strong> <a href="tel:+5184225500">+51 84 225 500</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:info@perurafting.com">info@perurafting.com</a></p>
+                    <p><strong>Hours:</strong> Mon–Sat, 7:00 AM – 6:00 PM PET</p>
+                </div>
+
+                <div class="map-container">
+                    <!-- Note: inline style="border:0" has been removed; style via styles/rafting.css -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3879.257!2d-71.9788!3d-13.5167!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDMxJzAwLjEiUyA3McKwNTgnNDMuNyJX!5e0!3m2!1sen!2spe!4v1700000000000" title="Peru Rafting location map in Cusco, Peru" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <section class="team-section" aria-labelledby="team-heading">
+            <h2 id="team-heading">Meet Our Team</h2>
+
+            <div class="team-grid">
+                <figure>
+                    <img src="images/employee-1.jpg" alt="Mateo Quispe, Lead River Guide">
+                    <figcaption>Mateo Quispe — Lead River Guide</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/employee-2.jpg" alt="Valeria Mendoza, Trip Coordinator">
+                    <figcaption>Valeria Mendoza — Trip Coordinator</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/employee-3.jpg" alt="Carlos Huaman, Safety Director">
+                    <figcaption>Carlos Huaman — Safety Director</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="contact-form-section" aria-labelledby="form-heading">
+            <h2 id="form-heading">Send Us a Message</h2>
+
+            <form class="contact-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="user-name">Full Name</label>
+                    <input type="text" id="user-name" name="user_name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="user-email">Email Address</label>
+                    <input type="email" id="user-email" name="user_email" placeholder="you@example.com" required>
+                </div>
+
+                <fieldset class="form-group">
+                    <legend>Purpose of Message</legend>
+
+                    <div class="radio-option">
+                        <input type="radio" id="purpose-general" name="message_purpose" value="General Inquiry" required>
+                        <label for="purpose-general">General Inquiry</label>
+                    </div>
+
+                    <div class="radio-option">
+                        <input type="radio" id="purpose-reservation" name="message_purpose" value="Reservation Question">
+                        <label for="purpose-reservation">Reservation Question</label>
+                    </div>
+
+                    <div class="radio-option">
+                        <input type="radio" id="purpose-suggestion" name="message_purpose" value="Website Suggestion">
+                        <label for="purpose-suggestion">Website Suggestion</label>
+                    </div>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="user-message">Message</label>
+                    <textarea id="user-message" name="user_message" rows="5" placeholder="Write your message here..." required></textarea>
+                </div>
+
+                <div class="form-group checkbox-option">
+                    <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                    <label for="newsletter">Please subscribe me to the monthly newsletter</label>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>&copy; 2026 Peru Rafting | Idibeke Jackson</p>
+
+        <nav class="socialmedia">
+
+            <a href="https://facebook.com">
+                <img src="images/facebook.svg" alt="Facebook">
+            </a>
+
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.svg" alt="LinkedIn">
+            </a>
+
+            <a href="https://instagram.com">
+                <img src="images/instagram.svg" alt="Instagram">
+            </a>
+
+        </nav>
+
+    </footer>
+
+</body>
+
+</html>
